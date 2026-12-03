@@ -83,8 +83,10 @@ strong { color: var(--text); font-weight: 600; }
 .nav a:hover { color: var(--text); }
 .nav-cta { color: var(--text) !important; border: 1px solid var(--line-2); padding: 7px 14px; border-radius: 999px; }
 .nav-cta:hover { border-color: var(--accent); }
+.nav-gh { display: inline-flex; align-items: center; padding: 4px; }
+.nav-gh:hover { color: var(--accent) !important; }
 @media (max-width: 640px) {
-  .nav li:not(:last-child) { display: none; }
+  .nav li:not(:last-child):not(:nth-last-child(2)) { display: none; }
 }
 
 /* ---------------- HERO ---------------- */
