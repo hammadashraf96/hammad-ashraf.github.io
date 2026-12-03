@@ -16,9 +16,9 @@
    The public key is meant to be visible in browser code.
    Until all three are filled in, the form falls back to opening the visitor's email app. */
 const EMAILJS = {
-  serviceId: "",
-  templateId: "",
-  publicKey: "",
+  serviceId: "service_gq1458w",
+  templateId: "contacthammad",
+  publicKey: "bmRPBZ7IgVQGrJv_w",
 };
 const SUBJECT_PREFIX = "GITHUB-Portfolio: ";
 const CONTACT_EMAIL = "hammadashraf96@gmail.com";
