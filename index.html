@@ -1,16 +1,265 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Hammad Ashraf — Test &amp; Validation Engineer. ATE platforms, flying probe, power electronics, and Python/SQL automation." />
-    <meta name="author" content="Hammad Ashraf" />
-    <title>Hammad Ashraf — Test &amp; Validation Engineer</title>
-    <script type="module" crossorigin src="/assets/index-NnBWxo10.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-jD9-QV82.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hammad Ashraf — Test &amp; Validation Engineer</title>
+  <meta name="description" content="Hammad Ashraf — Test & Validation Engineer. ATE platforms, flying probe, power electronics, embedded wearables and Python/SQL automation." />
+  <meta name="author" content="Hammad Ashraf" />
+  <meta name="theme-color" content="#07090c" />
+  <meta property="og:title" content="Hammad Ashraf — Test & Validation Engineer" />
+  <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <img class="brand-mark" src="favicon.svg" alt="" width="26" height="26" />
+      <span>HA</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <canvas id="scope" aria-hidden="true"></canvas>
+      <div class="scope-readout top mono" aria-hidden="true">
+        <span class="ch ch1">CH1 1.00V/div</span>
+        <span class="ch ch2">CH2 CAN_H</span>
+        <span class="ch ch3">CH3 ring-down</span>
+        <span class="trig">TRIG ↑ AUTO</span>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow mono"><span class="led"></span> DUT online · all tests passing</p>
+        <h1>Hammad<br /><span class="grad">Ashraf</span></h1>
+        <p class="lede">Test &amp; Validation Engineer. I bring up hardware, find the root cause when it fails, and write the automation that makes sure it doesn't happen twice.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="scope-readout bottom mono" aria-hidden="true">
+        <span id="meas-freq">FREQ —</span>
+        <span id="meas-vpp">Vpp —</span>
+        <span>TIME 5.00ms/div</span>
+        <span class="hint">move your cursor ↔</span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="kicker mono">01 / about</p>
+        <h2>From the probe tip to the database.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a validation and test engineer with hands-on experience across hardware bring-up, PCBA test fixture design, root cause analysis and test automation.</p>
+          <p>My background spans <strong>ATE platforms</strong> (Advantest V93000 SOC/ASIC systems), <strong>flying probe</strong> (Acculogic FLS980Dxi), <strong>power electronics</strong> (inverters, DC-DC converters) and <strong>CAN bus integration</strong> on EV thermal management systems.</p>
+          <p>Outside work I build things that sit on a wrist and talk to an AI: ESP32-S3 and nRF52840 wearables, BLE sensor pipelines, and Claude-powered tools that automate the boring parts of my day.</p>
+        </div>
+        <dl class="spec reveal" aria-label="Spec sheet">
+          <div><dt>Role</dt><dd>Test &amp; Validation Engineer</dd></div>
+          <div><dt>Current</dt><dd>Advantest · since May 2024</dd></div>
+          <div><dt>Platforms</dt><dd>V93000 ATE · Acculogic flying probe</dd></div>
+          <div><dt>Hardware</dt><dd>Power electronics · CAN · embedded</dd></div>
+          <div><dt>Code</dt><dd>Python · C++ · SQL</dd></div>
+          <div><dt>Education</dt><dd>EE degree (power electronics) · MS Computer Science</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <p class="kicker mono">02 / skills</p>
+        <h2>Four channels, one trace.</h2>
+        <p class="sub">What I bring to a bench, grouped the way I use it.</p>
+      </div>
+      <div class="channels">
+        <article class="channel reveal" style="--c: var(--ch1)">
+          <header><span class="probe"></span><h3>Test &amp; Validation</h3><span class="mono tag">CH1</span></header>
+          <ul class="chips">
+            <li>Advantest V93000 ATE</li><li>Flying probe (Acculogic)</li><li>PCBA test fixtures</li><li>Hardware bring-up</li>
+            <li>Root cause analysis · 5 Whys</li><li>FPY &amp; Pareto analysis</li><li>Oscilloscopes</li><li>Logic analyzers</li><li>Test documentation</li>
+          </ul>
+        </article>
+        <article class="channel reveal" style="--c: var(--ch2)">
+          <header><span class="probe"></span><h3>Hardware &amp; Embedded</h3><span class="mono tag">CH2</span></header>
+          <ul class="chips">
+            <li>Power electronics</li><li>Inverters · DC-DC</li><li>CAN bus</li><li>OpenECU M130</li>
+            <li>ESP32-S3</li><li>nRF52840</li><li>Bluetooth Low Energy</li><li>Arduino · PlatformIO</li><li>KiCad</li><li>OpenSCAD enclosures</li>
+          </ul>
+        </article>
+        <article class="channel reveal" style="--c: var(--ch3)">
+          <header><span class="probe"></span><h3>Software &amp; Automation</h3><span class="mono tag">CH3</span></header>
+          <ul class="chips">
+            <li>Python</li><li>C++</li><li>SQL / MySQL</li><li>FastAPI</li><li>REST APIs · OAuth 2.0</li>
+            <li>Playwright</li><li>TypeScript · React</li><li>Java</li><li>MATLAB</li><li>LabVIEW</li>
+          </ul>
+        </article>
+        <article class="channel reveal" style="--c: var(--ch4)">
+          <header><span class="probe"></span><h3>AI &amp; Tooling</h3><span class="mono tag">CH4</span></header>
+          <ul class="chips">
+            <li>Claude API · Claude Code</li><li>Voice assistants</li><li>Whisper · TTS</li><li>Remotion · ComfyUI</li>
+            <li>Microsoft Graph</li><li>Tailscale</li><li>Git · GitHub Actions</li><li>JIRA · Confluence</li><li>MongoDB</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <p class="kicker mono">03 / experience</p>
+        <h2>Where I've done the work.</h2>
+      </div>
+      <ol class="timeline">
+        <li class="job reveal">
+          <div class="job-meta mono"><span class="dot"></span>May 2024 — Present</div>
+          <div class="job-card">
+            <h3>Test &amp; Validation Engineer</h3>
+            <p class="company">Advantest</p>
+            <ul>
+              <li>Debug, test and validate tester boards for <strong>V93000 SOC/ASIC ATE</strong> systems with oscilloscopes, logic analyzers and structured RCA, isolating faults at board and signal level before any rework.</li>
+              <li>Design and maintain PCBA-level test fixtures for the <strong>Acculogic FLS980Dxi</strong> flying prober and bench setups: pin mapping, probing strategy and fixture documentation.</li>
+              <li>Lead root cause investigations on flying-prober failures using 5 Whys to separate hardware from software faults.</li>
+              <li>Built Python automation that cut per-board test-report fixing from <strong>several minutes to seconds</strong>, plus a REST API file search across three networked machines.</li>
+              <li>Designed a <strong>SQL FPY / defect-tracking database</strong> that replaced a paper process, enabling real-time yield monitoring and Pareto analysis for quality, assembly and management.</li>
+              <li>Track defects and test status in JIRA and Confluence; report yield trends and corrective actions cross-functionally.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="job-meta mono"><span class="dot"></span>Jun 2023 — Nov 2023</div>
+          <div class="job-card">
+            <h3>Controls Engineer (Internship)</h3>
+            <p class="company">EV Thermal Flow Solutions</p>
+            <ul>
+              <li>Sole engineer on site: developed and validated circuit elements for a custom motor-driver module; ran component trade-offs for a low-voltage inverter and DC-DC stage in an EV thermal management system.</li>
+              <li>Debugged a live <strong>CAN bus</strong> failure by decoding raw frames on a logic analyzer and traced it to a baud-rate mismatch between transmitter and receiver.</li>
+              <li>Ported Python control logic to <strong>C++ on an OpenECU M130</strong> for better timing determinism; built Python/C++ harnesses for hardware I/O and firmware integration tests.</li>
+              <li>Validated CAN signal integrity and message timing across the full system and documented results against feature specs for design reviews.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <p class="kicker mono">04 / projects</p>
+        <h2>Things I've built.</h2>
+        <p class="sub">Work tools that saved real hours, and side projects where hardware meets AI.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
+        <button class="filter" data-filter="automation" aria-pressed="false">Automation</button>
+        <button class="filter" data-filter="ai" aria-pressed="false">AI</button>
+      </div>
+      <div class="projects">
+        <article class="project feature reveal" data-tags="hardware ai">
+          <div class="project-top"><span class="status proto">Prototype</span><span class="mono idx">P-01</span></div>
+          <h3>Jarvis Pendant</h3>
+          <p>A touch-to-talk ESP32-S3 wearable that plans your day, buzzes reminders and keeps you on top of work email, with Claude as the brain. Custom firmware, a FastAPI backend and a 3D-printed enclosure.</p>
+          <ul class="stack mono"><li>ESP32-S3</li><li>M5Stack</li><li>PlatformIO</li><li>FastAPI</li><li>Claude</li><li>OpenSCAD</li></ul>
+        </article>
+        <article class="project feature reveal" data-tags="hardware">
+          <div class="project-top"><span class="status proto">Prototype</span><span class="mono idx">P-02</span></div>
+          <h3>Human Snap Tracker</h3>
+          <p>A personal biofeedback band. A Polar H10 streams heartbeats over BLE; when heart-rate variability drops while you sit still, you get one silent wrist buzz. One button teaches it which cues were right.</p>
+          <ul class="stack mono"><li>nRF52840</li><li>ESP32-S3</li><li>BLE · Bleak</li><li>Python</li><li>HRV</li><li>Haptics</li></ul>
+        </article>
+        <article class="project reveal" data-tags="automation">
+          <div class="project-top"><span class="status work">At work</span><span class="mono idx">P-03</span></div>
+          <h3>Test Report Automation</h3>
+          <p>Engineers spent minutes per board hand-fixing formatted test reports. One Python script made it a single click, later extended with a REST API file search across three networked machines.</p>
+          <ul class="stack mono"><li>Python</li><li>REST API</li></ul>
+        </article>
+        <article class="project reveal" data-tags="automation">
+          <div class="project-top"><span class="status work">At work</span><span class="mono idx">P-04</span></div>
+          <h3>FPY Failure Tracking DB</h3>
+          <p>Replaced a paper tracking process with a SQL database capturing defect type, date code, rework and scrap cause per board, powering real-time first-pass-yield monitoring and Pareto analysis.</p>
+          <ul class="stack mono"><li>SQL</li><li>Python</li><li>Pareto</li></ul>
+        </article>
+        <article class="project reveal" data-tags="automation ai">
+          <div class="project-top"><span class="status live">Public</span><span class="mono idx">P-05</span></div>
+          <h3>Job Agent</h3>
+          <p>Screens engineering job listings with Claude, tailors the resume and cover letter to each description, fills full ATS forms (Workday, Greenhouse, Lever and more) and tracks everything in SQLite.</p>
+          <ul class="stack mono"><li>Python</li><li>Playwright</li><li>Claude API</li><li>SQLite</li></ul>
+          <div class="links"><a href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener">Live page ↗</a><a href="https://github.com/hammadashraf96/job-agent" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+        <article class="project wide reveal" data-tags="automation ai">
+          <div class="project-top"><span class="status proto">Active</span><span class="mono idx">P-06</span></div>
+          <h3>YouTube Explainer Pipeline</h3>
+          <p>A local, checkpointed pipeline that goes from script to narration, animated scenes, render, QA and upload, on one laptop with an 8 GB GPU. No cloud generation and no paid APIs.</p>
+          <ul class="stack mono"><li>Remotion</li><li>Kokoro TTS</li><li>Whisper</li><li>ComfyUI</li><li>Claude Code</li></ul>
+          <div class="links"><a href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener">Project page ↗</a></div>
+        </article>
+        <article class="project wide reveal" data-tags="ai">
+          <div class="project-top"><span class="status live">Public</span><span class="mono idx">P-07</span></div>
+          <h3>Math Helper</h3>
+          <p>Snap a photo of any math problem and get a step-by-step solution, with structured lessons, practice quizzes and a saved-problem library.</p>
+          <ul class="stack mono"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>OpenAI API</li></ul>
+          <div class="links"><a href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener">Preview ↗</a><a href="https://github.com/hammadashraf96/math-helper" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="contact-wrap">
+        <div class="section-head reveal">
+          <p class="kicker mono">05 / contact</p>
+          <h2>Send a signal.</h2>
+          <p class="sub">Hiring, collaborating, or curious about a project? Drop a message and it lands straight in my inbox.</p>
+          <ul class="contact-links mono">
+            <li><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></li>
+            <li><a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">github.com/hammadashraf96 ↗</a></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="row">
+            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name" /></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@company.com" /></label>
+          </div>
+          <label>Subject<input name="subject" type="text" required maxlength="150" placeholder="What's this about?" /></label>
+          <label>Message<textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me a bit more…"></textarea></label>
+          <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-foot">
+            <button class="btn primary" type="submit" id="send-btn">Send message</button>
+            <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Hammad Ashraf</span>
+    <span>Hand-built: HTML, CSS, one canvas, no frameworks.</span>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
 </html>
