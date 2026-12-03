@@ -12,7 +12,7 @@
      templateId → Email Templates → your template ID (template_xxxxxxx)
      publicKey  → Account → General → Public Key
    In the template set:  Subject = {{subject}}
-   Body can use: {{from_name}}, {{from_email}}, {{subject}}, {{message}}, and set Reply-To = {{from_email}}.
+   Body can use: {{from_name}}, {{from_email}}, {{subject}}, {{topic}} (subject without prefix), {{message}}; set Reply-To = {{from_email}}.
    The public key is meant to be visible in browser code.
    Until all three are filled in, the form falls back to opening the visitor's email app. */
 const EMAILJS = {
@@ -237,7 +237,8 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
           template_id: EMAILJS.templateId,
           user_id: EMAILJS.publicKey,
           template_params: {
-            subject,
+            subject,                        // "GITHUB-Portfolio: …" — used as the email subject in your inbox
+            topic: data.subject.trim(),     // the visitor's subject without the prefix — for the auto-reply body
             from_name: data.name.trim(),
             from_email: data.email.trim(),
             reply_to: data.email.trim(),
